@@ -1,3 +1,3 @@
 Welcome to the VaultAPI wiki!
 
-Javadocs: http://milkbowl.github.com/vaultapi
+Javadocs: http://milkbowl.github.io/VaultAPI/
