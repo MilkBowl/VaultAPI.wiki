@@ -1,1 +1,1 @@
- © 2023 Vault
+ © 2023 Vault Inc.
